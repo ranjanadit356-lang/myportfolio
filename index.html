@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adit Ranjan | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#8b5cf6',
+                        accent: '#06b6d4',
+                        dark: '#0f172a',
+                        darker: '#020617',
+                        warning: '#f59e0b',
+                        success: '#10b981',
+                        info: '#0ea5e9',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-darker text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-darker/80 backdrop-blur-lg border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#home" class="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                    AR
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#education" class="nav-link">Education</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#experience" class="nav-link">Experience</a>
+                    <a href="#achievements" class="nav-link">Achievements</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-white p-2">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark/95 backdrop-blur-lg border-t border-white/10">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#home" class="block nav-link-mobile">Home</a>
+                <a href="#about" class="block nav-link-mobile">About</a>
+                <a href="#skills" class="block nav-link-mobile">Skills</a>
+                <a href="#education" class="block nav-link-mobile">Education</a>
+                <a href="#projects" class="block nav-link-mobile">Projects</a>
+                <a href="#experience" class="block nav-link-mobile">Experience</a>
+                <a href="#achievements" class="block nav-link-mobile">Achievements</a>
+                <a href="#contact" class="block nav-link-mobile">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <!-- Animated Background -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute w-96 h-96 bg-primary/30 rounded-full blur-3xl -top-48 -left-48 animate-blob"></div>
+            <div class="absolute w-96 h-96 bg-secondary/30 rounded-full blur-3xl top-1/2 -right-48 animate-blob animation-delay-2000"></div>
+            <div class="absolute w-96 h-96 bg-accent/30 rounded-full blur-3xl -bottom-48 left-1/3 animate-blob animation-delay-4000"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <div class="mb-8 animate-fade-in-up">
+                <div class="profile-container">
+                    <!-- Rotating Border -->
+                    <div class="profile-border"></div>
+                    <!-- Glow Effect -->
+                    <div class="profile-glow"></div>
+                    <!-- Photo -->
+                    <div class="profile-image-wrapper">
+                        <img src="profile.png" alt="Adit Ranjan" class="profile-image">
+                    </div>
+                    <!-- Floating Particles -->
+                    <div class="profile-particle particle-1"></div>
+                    <div class="profile-particle particle-2"></div>
+                    <div class="profile-particle particle-3"></div>
+                    <div class="profile-particle particle-4"></div>
+                </div>
+            </div>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold mb-4 animate-fade-in-up animation-delay-200">
+                Hi, I'm <span class="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">Adit Ranjan</span>
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-400 mb-4 animate-fade-in-up animation-delay-400">
+                Mechanical Engineer | Software Enthusiast
+            </p>
+            <p class="text-lg text-gray-500 mb-8 max-w-2xl mx-auto animate-fade-in-up animation-delay-600">
+                NIT Calicut | B.Tech in Mechanical Engineering with Minor in Smart Mobility & EVs
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 mb-8 animate-fade-in-up animation-delay-800">
+                <a href="#contact" class="btn-primary">
+                    <i class="fas fa-paper-plane mr-2"></i>Get In Touch
+                </a>
+                <a href="#projects" class="btn-secondary">
+                    <i class="fas fa-folder-open mr-2"></i>View Projects
+                </a>
+            </div>
+            <div class="flex justify-center gap-6 animate-fade-in-up animation-delay-1000">
+                <a href="https://github.com" target="_blank" class="social-icon">
+                    <i class="fab fa-github text-2xl"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin text-2xl"></i>
+                </a>
+                <a href="mailto:ranjanadit356@gmail.com" class="social-icon">
+                    <i class="fas fa-envelope text-2xl"></i>
+                </a>
+                <a href="tel:+917380858100" class="social-icon">
+                    <i class="fas fa-phone text-2xl"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-gray-400 hover:text-white transition-colors">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">About Me</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 animate-on-scroll">
+                    <div class="card p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-cogs text-primary text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold">Mechanical Background</h3>
+                        </div>
+                        <p class="text-gray-400">
+                            Passionate mechanical engineering student at NIT Calicut, with a minor in Smart Mobility and EVs. 
+                            Skilled in powertrain simulation, CAD, and FEA, with hands-on experience in mechanical assembly and product design.
+                        </p>
+                    </div>
+                    
+                    <div class="card p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-gradient-to-br from-secondary/20 to-accent/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-rocket text-accent text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold">IT Enthusiasm</h3>
+                        </div>
+                        <p class="text-gray-400">
+                            Strong inclination toward the IT and software domain with solid foundations in C++, 
+                            Data Structures & Algorithms, and web development. Keen interest in modern technologies 
+                            related to software development, data engineering, and cloud platforms.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="animate-on-scroll animation-delay-200">
+                    <div class="card p-8">
+                        <h3 class="text-2xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                            Quick Facts
+                        </h3>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 hover:scale-105">
+                                <div class="text-3xl font-bold text-primary mb-2">8.9</div>
+                                <div class="text-gray-400 text-sm">CGPA</div>
+                            </div>
+                            <div class="text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 hover:scale-105">
+                                <div class="text-3xl font-bold text-secondary mb-2">9.0</div>
+                                <div class="text-gray-400 text-sm">Minor CGPA</div>
+                            </div>
+                            <div class="text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 hover:scale-105">
+                                <div class="text-3xl font-bold text-accent mb-2">97%</div>
+                                <div class="text-gray-400 text-sm">Class 10th</div>
+                            </div>
+                            <div class="text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 hover:scale-105">
+                                <div class="text-3xl font-bold text-pink-500 mb-2">93%</div>
+                                <div class="text-gray-400 text-sm">Class 12th</div>
+                            </div>
+                        </div>
+                        <div class="mt-6 p-4 bg-gradient-to-r from-primary/10 to-accent/10 rounded-xl border border-primary/20">
+                            <p class="text-center text-gray-300">
+                                <i class="fas fa-map-marker-alt text-primary mr-2"></i>
+                                Kanpur, Uttar Pradesh, India
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-dark/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Skills</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Technical Skills -->
+                <div class="card p-6 animate-on-scroll">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center justify-center mx-auto mb-4 rotate-3d">
+                            <i class="fas fa-laptop-code text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Technical Skills</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="skill-tag">C++</div>
+                        <div class="skill-tag">DSA</div>
+                        <div class="skill-tag">HTML/CSS</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">SQL</div>
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">MATLAB</div>
+                        <div class="skill-tag">SolidWorks</div>
+                        <div class="skill-tag">Ansys Fluent</div>
+                        <div class="skill-tag">Git/GitHub</div>
+                        <div class="skill-tag">MS Excel</div>
+                        <div class="skill-tag">DBMS</div>
+                    </div>
+                </div>
+                
+                <!-- Soft Skills -->
+                <div class="card p-6 animate-on-scroll animation-delay-200">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-r from-secondary to-accent rounded-xl flex items-center justify-center mx-auto mb-4 rotate-3d">
+                            <i class="fas fa-users text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Soft Skills</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center p-3 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <i class="fas fa-comments text-primary mr-3"></i>
+                            <span>Communication</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <i class="fas fa-crown text-secondary mr-3"></i>
+                            <span>Leadership</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <i class="fas fa-book-reader text-accent mr-3"></i>
+                            <span>Self Learner</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-3"></i>
+                            <span>Creativity</span>
+                        </div>
+                        <div class="flex items-center p-3 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <i class="fas fa-handshake text-pink-500 mr-3"></i>
+                            <span>Team Player</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Languages -->
+                <div class="card p-6 animate-on-scroll animation-delay-400">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-gradient-to-r from-accent to-pink-500 rounded-xl flex items-center justify-center mx-auto mb-4 rotate-3d">
+                            <i class="fas fa-language text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Languages</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <div class="flex justify-between items-center mb-2">
+                                <span>English</span>
+                                <span class="text-primary">Fluent</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-primary to-secondary h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <div class="flex justify-between items-center mb-2">
+                                <span>Hindi</span>
+                                <span class="text-secondary">Native</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-secondary to-accent h-2 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white/5 rounded-lg hover:bg-white/10 transition-all duration-300">
+                            <div class="flex justify-between items-center mb-2">
+                                <span>German</span>
+                                <span class="text-accent">Basic</span>
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2">
+                                <div class="bg-gradient-to-r from-accent to-pink-500 h-2 rounded-full" style="width: 30%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Education</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-primary via-secondary to-accent rounded-full"></div>
+                
+                <!-- NIT Calicut -->
+                <div class="flex flex-col md:flex-row items-center mb-12 animate-on-scroll">
+                    <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                        <div class="card p-6 inline-block text-left md:text-right">
+                            <div class="flex items-center justify-start md:justify-end mb-3">
+                                <span class="bg-primary/20 text-primary px-3 py-1 rounded-full text-sm">Aug 2023 - Apr 2027</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">National Institute of Technology, Calicut</h3>
+                            <p class="text-gray-400 mb-2">B.Tech in Mechanical Engineering</p>
+                            <p class="text-gray-400 mb-3">Minor in Smart Mobility and Electric Vehicle</p>
+                            <div class="flex gap-4 justify-start md:justify-end">
+                                <span class="text-primary font-semibold">CGPA: 8.9</span>
+                                <span class="text-secondary font-semibold">Minor: 9.0</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hidden md:flex w-12 h-12 bg-gradient-to-r from-primary to-secondary rounded-full items-center justify-center z-10 timeline-dot">
+                        <i class="fas fa-graduation-cap text-white"></i>
+                    </div>
+                    <div class="md:w-1/2 md:pl-12"></div>
+                </div>
+                
+                <!-- Class 12 -->
+                <div class="flex flex-col md:flex-row items-center mb-12 animate-on-scroll animation-delay-200">
+                    <div class="md:w-1/2 md:pr-12"></div>
+                    <div class="hidden md:flex w-12 h-12 bg-gradient-to-r from-secondary to-accent rounded-full items-center justify-center z-10 timeline-dot">
+                        <i class="fas fa-school text-white"></i>
+                    </div>
+                    <div class="md:w-1/2 md:pl-12 mb-4 md:mb-0">
+                        <div class="card p-6">
+                            <div class="flex items-center mb-3">
+                                <span class="bg-secondary/20 text-secondary px-3 py-1 rounded-full text-sm">2021 - 2023</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Woodbine Gardenia School, Kanpur</h3>
+                            <p class="text-gray-400 mb-2">AISSCE (Class 12)</p>
+                            <span class="text-secondary font-semibold">Percentage: 93%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Class 10 -->
+                <div class="flex flex-col md:flex-row items-center animate-on-scroll animation-delay-400">
+                    <div class="md:w-1/2 md:pr-12 md:text-right mb-4 md:mb-0">
+                        <div class="card p-6 inline-block text-left md:text-right">
+                            <div class="flex items-center justify-start md:justify-end mb-3">
+                                <span class="bg-accent/20 text-accent px-3 py-1 rounded-full text-sm">2021</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Woodbine Gardenia School, Kanpur</h3>
+                            <p class="text-gray-400 mb-2">AISSE (Class 10)</p>
+                            <span class="text-accent font-semibold">Percentage: 97%</span>
+                        </div>
+                    </div>
+                    <div class="hidden md:flex w-12 h-12 bg-gradient-to-r from-accent to-pink-500 rounded-full items-center justify-center z-10 timeline-dot">
+                        <i class="fas fa-book text-white"></i>
+                    </div>
+                    <div class="md:w-1/2 md:pl-12"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-dark/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Projects</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cloud Native Project -->
+                <div class="project-card animate-on-scroll">
+                    <div class="relative overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center">
+                            <i class="fas fa-cloud text-6xl text-primary/50"></i>
+                        </div>
+                        <div class="absolute top-4 right-4">
+                            <span class="bg-primary/80 text-white px-3 py-1 rounded-full text-xs">IT Domain</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-xl font-bold">Cloud-Native Risk Analytics</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Insurance Domain - November 2025</p>
+                        <ul class="text-gray-400 text-sm space-y-2 mb-4">
+                            <li><i class="fas fa-check text-primary mr-2"></i>Built cloud-native risk analytics pipeline</li>
+                            <li><i class="fas fa-check text-primary mr-2"></i>Python and SQL for data processing</li>
+                            <li><i class="fas fa-check text-primary mr-2"></i>REST APIs for dashboard integration</li>
+                            <li><i class="fas fa-check text-primary mr-2"></i>Rule-based risk scoring logic</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Cloud</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Food Delivery Website -->
+                <div class="project-card animate-on-scroll animation-delay-200">
+                    <div class="relative overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-secondary/20 to-accent/20 flex items-center justify-center">
+                            <i class="fas fa-utensils text-6xl text-secondary/50"></i>
+                        </div>
+                        <div class="absolute top-4 right-4">
+                            <span class="bg-secondary/80 text-white px-3 py-1 rounded-full text-xs">IT Domain</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-xl font-bold">Food Delivery Website</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Web Development - December 2025</p>
+                        <ul class="text-gray-400 text-sm space-y-2 mb-4">
+                            <li><i class="fas fa-check text-secondary mr-2"></i>Responsive design from scratch</li>
+                            <li><i class="fas fa-check text-secondary mr-2"></i>Clean UI for menu & orders</li>
+                            <li><i class="fas fa-check text-secondary mr-2"></i>Flexbox & media queries</li>
+                            <li><i class="fas fa-check text-secondary mr-2"></i>Cross-device compatibility</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Flexbox</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Powertrain Simulation -->
+                <div class="project-card animate-on-scroll animation-delay-400">
+                    <div class="relative overflow-hidden">
+                        <div class="h-48 bg-gradient-to-br from-accent/20 to-pink-500/20 flex items-center justify-center">
+                            <i class="fas fa-tractor text-6xl text-accent/50"></i>
+                        </div>
+                        <div class="absolute top-4 right-4">
+                            <span class="bg-accent/80 text-white px-3 py-1 rounded-full text-xs">Mechanical</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-xl font-bold">Powertrain Simulation</h3>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Agricultural Tractor - May 2025 - Present</p>
+                        <ul class="text-gray-400 text-sm space-y-2 mb-4">
+                            <li><i class="fas fa-check text-accent mr-2"></i>Dynamic simulation model using Simscape</li>
+                            <li><i class="fas fa-check text-accent mr-2"></i>Engine, transmission & drivetrain</li>
+                            <li><i class="fas fa-check text-accent mr-2"></i>Energy flow & torque analysis</li>
+                            <li><i class="fas fa-check text-accent mr-2"></i>Performance under varying loads</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Simscape</span>
+                            <span class="tech-tag">Simulation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Experience</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="card p-8 animate-on-scroll">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-6">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Intern - Winder Assembly</h3>
+                            <p class="text-primary text-lg">Lohia Corp Ltd.</p>
+                        </div>
+                        <div class="mt-4 md:mt-0">
+                            <span class="bg-primary/20 text-primary px-4 py-2 rounded-full">June 2025</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center text-gray-400 mb-6">
+                        <i class="fas fa-map-marker-alt mr-2"></i>
+                        <span>Kanpur, Uttar Pradesh</span>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-2 h-2 bg-primary rounded-full mt-2 mr-4 flex-shrink-0"></div>
+                            <p class="text-gray-300">Worked in Winder Assembly section at Lohia Corp Ltd., gaining hands-on experience in manufacturing processes.</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-2 h-2 bg-secondary rounded-full mt-2 mr-4 flex-shrink-0"></div>
+                            <p class="text-gray-300">Participated in the assembly of 5+ models of winder machines, understanding mechanical components and production workflows.</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-2 h-2 bg-accent rounded-full mt-2 mr-4 flex-shrink-0"></div>
+                            <p class="text-gray-300">Acquired in-depth understanding of working principles, design variations, and functional integration of winder machines used in the woven fabric industry.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-dark/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Achievements</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="achievement-card animate-on-scroll">
+                    <div class="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-award text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Reliance Foundation Scholarship</h3>
+                    <p class="text-gray-400 text-center">Prestigious scholarship awardee recognizing academic excellence and potential.</p>
+                </div>
+                
+                <div class="achievement-card animate-on-scroll animation-delay-200">
+                    <div class="w-16 h-16 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-medal text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Top 12 in Department</h3>
+                    <p class="text-gray-400 text-center">Among top 12 students from Mechanical Engineering department (2023-2027 batch).</p>
+                </div>
+                
+                <div class="achievement-card animate-on-scroll animation-delay-400">
+                    <div class="w-16 h-16 bg-gradient-to-r from-secondary to-accent rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-star text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Academic Excellence</h3>
+                    <p class="text-gray-400 text-center">Among top 3 students in both Class 10th and Class 12th.</p>
+                </div>
+                
+                <div class="achievement-card animate-on-scroll animation-delay-600">
+                    <div class="w-16 h-16 bg-gradient-to-r from-accent to-pink-500 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-trophy text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Multiple Awards</h3>
+                    <p class="text-gray-400 text-center">Won multiple awards in academics, cricket, and writing competitions.</p>
+                </div>
+                
+                <div class="achievement-card animate-on-scroll animation-delay-800">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-400 to-teal-500 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-baseball-ball text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">NIT Cricket Team</h3>
+                    <p class="text-gray-400 text-center">Opening batsman for NIT cricket team. District Player from Kanpur Nagar.</p>
+                </div>
+                
+                <div class="achievement-card animate-on-scroll animation-delay-1000">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-pen-fancy text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Writing Competitions</h3>
+                    <p class="text-gray-400 text-center">Recognized for creative writing skills through various competition victories.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">
+                    Have a question or want to work together? Feel free to reach out!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-6 animate-on-scroll">
+                    <div class="card p-6 flex items-center contact-info-card">
+                        <div class="w-14 h-14 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-envelope text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold">Email</h4>
+                            <a href="mailto:ranjanadit356@gmail.com" class="text-gray-400 hover:text-primary transition-colors">ranjanadit356@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="card p-6 flex items-center contact-info-card">
+                        <div class="w-14 h-14 bg-gradient-to-r from-secondary to-accent rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-phone text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold">Phone</h4>
+                            <a href="tel:+917380858100" class="text-gray-400 hover:text-secondary transition-colors">+91 7380858100</a>
+                        </div>
+                    </div>
+                    
+                    <div class="card p-6 flex items-center contact-info-card">
+                        <div class="w-14 h-14 bg-gradient-to-r from-accent to-pink-500 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold">Location</h4>
+                            <p class="text-gray-400">Kanpur, Uttar Pradesh, 209202</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card p-6 flex items-center contact-info-card">
+                        <div class="w-14 h-14 bg-gradient-to-r from-pink-500 to-purple-500 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="fas fa-university text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold">College Email</h4>
+                            <a href="mailto:adit_b230757me@nitc.ac.in" class="text-gray-400 hover:text-pink-500 transition-colors">adit_b230757me@nitc.ac.in</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="animate-on-scroll animation-delay-200">
+                    <form id="contact-form" class="card p-8" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Web3Forms Access Key -->
+                        <input type="hidden" name="access_key" value="724b0cae-37f5-493b-8527-65b6bbb5f95f">
+                        <!-- Optional: Redirect after submission -->
+                        <input type="hidden" name="redirect" value="">
+                        <!-- Optional: Custom subject line for email -->
+                        <input type="hidden" name="subject" value="New Contact Form Submission - Portfolio">
+                        <!-- Honeypot Spam Protection -->
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                        
+                        <div class="mb-6">
+                            <label for="name" class="block text-sm font-medium mb-2">Your Name</label>
+                            <input type="text" id="name" name="name" required
+                                class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-300"
+                                placeholder="John Doe">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block text-sm font-medium mb-2">Your Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-300"
+                                placeholder="john@example.com">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="subject-input" class="block text-sm font-medium mb-2">Subject</label>
+                            <input type="text" id="subject-input" name="subject_line" required
+                                class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-300"
+                                placeholder="Project Inquiry">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" required
+                                class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all duration-300 resize-none"
+                                placeholder="Your message here..."></textarea>
+                        </div>
+                        
+                        <button type="submit" id="submit-btn" class="w-full btn-primary py-4">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            <span>Send Message</span>
+                        </button>
+                        
+                        <div id="form-status" class="mt-4 text-center hidden"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="text-center md:text-left mb-4 md:mb-0">
+                    <a href="#home" class="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                        Adit Ranjan
+                    </a>
+                    <p class="text-gray-400 text-sm mt-1">Mechanical Engineer | Software Enthusiast</p>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://github.com" target="_blank" class="social-icon-footer">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon-footer">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:ranjanadit356@gmail.com" class="social-icon-footer">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="text-center text-gray-500 text-sm mt-6">
+                <p>&copy; 2026 Adit Ranjan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
